@@ -1,8 +1,4 @@
-# Installation
-
----
-
-## Download and installation
+# Download and installation
 
 [**Download Version 1.9.2**](https://github.com/Querz/mcaselector/releases/download/1.9.2/mcaselector-1.9.2.jar)
 
