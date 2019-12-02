@@ -5,7 +5,7 @@
 ---
 
 <!--toc-start-->
-* [Usage](/Usage)
+* [Usage](Usage)
 * [Supported Versions](#supported-versions)
 * [Headless mode](#headless-mode)
   * [Mandatory and optional parameters](#mandatory-and-optional-parameters)
