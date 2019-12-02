@@ -33,3 +33,5 @@ Here is an example suggestion:
 > * "loading..." (for when the chunk is still loading)
 > * "region file does not exist, please reload the map" (for when a region file does not exist)
 > * "chunk does not exist" (for when the region file exists but the chunk is empty)
+
+---

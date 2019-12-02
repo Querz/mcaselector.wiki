@@ -1,1 +1,1 @@
-[Table of contents](Home)
+<p align="center">[Table of contents](Home)</p>

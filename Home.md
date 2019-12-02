@@ -13,5 +13,6 @@
 * [Headless mode](Headless#headless-mode)
 * [Contributing](Contributing#contributing)
 * [Reporting a Bug](Bugs#reporting-a-bug-or-suggest-an-improvement)
+* [License](License#license)
 
 ---
