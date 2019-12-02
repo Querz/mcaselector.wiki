@@ -5,23 +5,12 @@
 ---
 
 <!--toc-start-->
-* [Usage](Usage)
-* [Installation](Installation)
+* [Usage](Usage#usage)
+* [Installation](Installation#installation)
+* [Headless mode](Headless#headless-mode)
+* [Contributing](Contributing#contributing)
+* [Reporting a Bug]()
 
-* [Supported Versions](#supported-versions)
-* [Headless mode](#headless-mode)
-  * [Mandatory and optional parameters](#mandatory-and-optional-parameters)
-    * [Create selection](#create-selection)
-    * [Export chunks](#export-chunks)
-    * [Import chunks](#import-chunks)
-    * [Delete chunks](#delete-chunks)
-    * [Change NBT](#change-nbt)
-    * [Cache images](#cache-images)
-    * [Configuration parameters](#configuration-parameters)
-  * [Filter query](#filter-query)
-  * [Change values](#change-values)
-* [Checkout and building](#checkout-and-building)
-* [Translation](#translation)
 * [Download and installation](#download-and-installation)
     * [If you have Java from Oracle installed on your system](#if-you-have-java-from-oracle-installed-on-your-system)
     * [If you have Minecraft Java Edition installed on your system](#if-you-have-minecraft-java-edition-installed-on-your-system)
