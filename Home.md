@@ -5,8 +5,8 @@
 ---
 
 <!--toc-start-->
-* [Usage](pages/Usage)
-* [Installation](pages/Installation)
+* [Usage](Usage)
+* [Installation](Installation)
 
 * [Supported Versions](#supported-versions)
 * [Headless mode](#headless-mode)
