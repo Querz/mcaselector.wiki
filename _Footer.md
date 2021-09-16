@@ -1,1 +1,1 @@
-<p align="center"><a href="Home">Table of contents</a></p>
+<p align="center"><a href="Home">Home</a></p>
