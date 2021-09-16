@@ -1,38 +1,123 @@
-# Download and installation
+# Download and Installation
 
-[**Download Version 1.9.2**](https://github.com/Querz/mcaselector/releases/download/1.9.2/mcaselector-1.9.2.jar)
+**MCA Selector modifies and deletes chunks in your Minecraft world. Please make backups of your world before using.**
+
+---
+
+[**Download Version 1.16.3 (Windows Installer)**](https://github.com/Querz/mcaselector/releases/download/1.16.3/MCA_Selector_Setup.exe)
+
+"Requirements":
+* Windows 7-10 64bit
+* At least 6 GB of RAM
+
+---
+
+[**Download Version 1.16.3 (Universal)**](https://github.com/Querz/mcaselector/releases/download/1.16.3/mcaselector-1.16.3.jar)
+
 
 "Requirements":
 * Either:
-  * JRE 8+, you can get it from [HERE](http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html)
+  * 64bit JRE 16+, with JavaFX either pre-packed or installed separately
   * A Minecraft Java Edition installation
 * A computer
+  * At least 6 GB of RAM. If lower, more RAM has to manually be assigned to the JVM using the `-Xmx` argument.
+    Assigning 4 GB is recommended.
 * A brain
 
-#### If you have Java from Oracle installed on your system
+### Using a JRE or JDK with pre-packed JavaFX (the simple way)
+The following steps describe a way to run MCA Selector using a JRE or JDK with pre-packed JavaFX.
 
-Most likely, `.jar` files are associated with java on your computer, it should therefore launch by simply double
-clicking the file (or however your OS is configured to open files using your mouse or keyboard). 
-If not, you can try `java -jar mcaselector-1.9.2.jar` from your console. If this doesn't work, you might want to look
-into how to modify the `PATH` variable on your system to tell your system that java is an executable program.
+With zulu JRE-FX:
+For Windows:
 
-#### If you have Minecraft Java Edition installed on your system
+* Download the JRE-FX-16 from [HERE](https://cdn.azul.com/zulu/bin/zulu16.30.15-ca-fx-jre16.0.1-win_x64.zip) into an
+  empty folder.
+* Move the previously downloaded `mcaselector-1.16.3.jar` into the same folder. Extract the content of the
+  downloaded .zip file into this folder.
+* Hold `Shift` and `right-click` an empty spot in this folder, and choose `Open PowerShell window here`. Type `& `
+  (with a space at the end), go into the previously extracted folder and drag and drop the `bin\java.exe` file into
+  the PowerShell window. Then complete the command by typing a space and ` -jar mcaselector-1.16.3.jar` and press
+  `Enter`.
 
-Minecraft Java Edition comes with a JRE that you can use to start the MCA Selector, so there is no need to install
-another version of java on your system. On Windows, that java version is usually located in
-`C:\Program Files (x86)\Minecraft\runtime\jre-x64\bin\` and once inside this folder you can simply run
-`java.exe -jar <path-to-mcaselector-1.9.2.jar>`. On Mac OS you should find it in
-`Applications/Minecraft.app/Contents/runtime/jre-x64/1.8.0_74/bin` where you can execute
-`./java -jar <path-to-mcaselector-1.9.2.jar>`.
+For MacOS:
 
-#### If you are using OpenJDK
+* Download the JDK-FX-16 from [HERE](https://cdn.azul.com/zulu/bin/zulu16.30.15-ca-fx-jdk16.0.1-macosx_x64.zip) into
+  an empty folder.
+* Extract the content of the downloaded .zip file into this folder.
+* Press `Cmd+Space`, type `Terminal` and press `Enter`. Go into the previously extracted folder and drag and drop
+  the `zulu-16.jdk/Contents/Home/bin/java` into the terminal. Continue to type `-jar ` (with a space at the end) and
+  drag-and drop the `mcaselector-1.16.3.jar` into the terminal as well, the press `Enter`.
 
-If you are using a distribution of OpenJDK, you have to make sure that it comes with JavaFX,
-as it is needed to run the MCA Selector. Some distributions like AdoptOpenJDK (shipped with most Linux distributions)
-do not ship with JavaFX by default. On Debian distributions, an open version of JavaFX is contained in the `openjfx`
-package. This or some other installation of JavaFX is required to run the `.jar`.
-##
-If none of these instructions work, apply "A brain" that you providently held ready
-after having read the "Requirements" section carefully.
+For Linux:
+
+* Download the JDK-FX-16 from [HERE](https://cdn.azul.com/zulu/bin/zulu16.30.15-ca-fx-jdk16.0.1-linux_x64.tar.gz)
+  into an empty folder.
+* Extract the content of the downloaded .tar.gz file into this folder.
+* Open your terminal of choice and navigate in the extracted folder into `bin`, then run `./java -jar
+  <path-to-mcaselector-1.16.3.jar>`.
+
+To avoid having to go through this process every time to start MCA Selector, the resulting command can be copied
+into a `.bat`-file on Windows or `.sh`-file on MacOS and Linux and can then be executed by double-clicking the
+`.bat`-file on Windows or running `sh <file>.sh` in the terminal / console on MacOS or Linux where `<file>` must be
+replaced by the name of the `.sh`-file.
+
+### When you receive an error from a previously installed version of Java
+"When I run `mcaselector-1.16.3.jar`, an error dialog appears that looks like this:"
+
+<p align="center">
+  <img src="/images/Installation/missing_javafx.png" alt="Popup dialog stating a missing JavaFX installation">
+</p>
+
+Open the console or terminal on your OS.
+
+For Windows:
+* Hold `Shift` and Right-click on an empty space on your desktop and select `Open PowerShell here` (`Open Command
+  window here` on Windows 8 and earlier).
+
+For MacOS:
+* Press `Cmd+Space`, type `Terminal` and press `Enter`.
+
+Type the command `java -version` and press `Enter`. If the output shows that your java command is linked to a Java
+version older than 16, make sure that you have Java 16 installed or proceed with [Using a JRE or JDK with pre-packed
+JavaFX (the simple way)](#using-a-jre-or-jdk-with-pre-packed-javafx-the-simple-way).
+
+For Windows and MacOS:
+* Type `java -jar ` (with a space at the end) and drag and drop the `mcaselector-1.16.3.jar` into the console and
+  hit `Enter`.
+
+For Linux:
+* Run `java -jar <path to mcaselector-1.16.3.jar` where you replace everything in `<>`.
+
+For Windows:
+* Download "JavaFX Windows SDK" for your Java version from [here](https://gluonhq.com/products/javafx/).
+* Unzip the `.zip`-file with your program of choice, then navigate into the unzipped folder.
+* Hold `Shift` and Right-click on an empty space in that folder and select `Open PowerShell window here` (`Open
+  Command window here` on Windows 8 and earlier). Type `java --module-path ` (with a space at the end), then drag
+  and drop the `lib`-folder into the console. Continue to type ` --add-modules ALL-MODULE-PATH -jar ` (with a space
+  at the beginning and the end), then drag and drop the `mcaselector-1.16.3.jar` into the console and hit `Enter`.
+
+For MacOS:
+* Download "JavaFX Mac OS X SDK" for your Java version from [here](https://gluonhq.com/products/javafx/).
+* Double-click the `.zip`-file to unpack, then navigate into the unzipped folder.
+* Press `Cmd+Space`, type `Terminal` and press `Enter`. Type `java --module-path ` (with a space at the end), then
+  drag and drop the `lib`-folder into the console. Continue to type `--add-modules ALL-MODULE-PATH -jar ` (with a
+  space at the end), then drag and drop the `mcaselector-1.16.3.jar` into the console and hit `Enter`.
+
+For Linux:
+* Download "JavaFX Linux SDK" for your Java version from [here](https://gluonhq.com/products/javafx/).
+* Unzip the `.zip`-file with your program of choice.
+* Open the command prompt and run `java --module-path <path to unzipped folder>/lib --add-modules ALL-MODULE-PATH
+  -jar <path to mcaselector-1.16.3.jar>` where you replace everything in `<>` with the appropriate paths.
+* Some distributions like AdoptOpenJDK (shipped with most Linux distributions) do not ship with JavaFX by default.
+  On Debian, an open version of JavaFX is contained in the `openjfx` package. This or some other installation of
+  JavaFX is required to run the `mcaselector-1.16.3.jar`.
+
+To avoid having to go through this process every time to start MCA Selector, the resulting command can be copied
+into a `.bat`-file on Windows or `.sh`-file on MacOS and Linux and can then be executed by double-clicking the
+`.bat`-file on Windows or running `sh <file>.sh` in the terminal / console on MacOS or Linux where `<file>` must be
+replaced by the name of the `.sh`-file.
 
 ---
+
+If none of these instructions work, apply "A brain" that you providently held ready after having read the
+"Requirements" section carefully. Or ask your question on [Discord](https://discord.gg/h942U8U).
