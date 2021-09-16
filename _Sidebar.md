@@ -1,5 +1,6 @@
 **[Home](Home)**
 
 ---
-
-[Download and Installation](Installation)
+**Getting started**
+* [Download and Installation](Installation)
+* [Navigation](Navigation)
