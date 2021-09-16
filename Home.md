@@ -1,10 +1,10 @@
 # Welcome to the MCA Selector Wiki!
 
-#### An external tool to export or delete selected chunks and regions from a world save of Minecraft Java Edition.
+#### An external tool to export, delete or edit selected chunks and regions in _Minecraft Java Edition_ world saves.
 
 ---
 
-[**Download Version 1.9.2**](https://github.com/Querz/mcaselector/releases/download/1.9.2/mcaselector-1.9.2.jar)
+[Download and Installation](Installation#download-and-installation)
 
 ---
 
