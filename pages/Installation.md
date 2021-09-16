@@ -65,7 +65,7 @@ replaced by the name of the `.sh`-file.
 "When I run `mcaselector-1.16.3.jar`, an error dialog appears that looks like this:"
 
 <p align="center">
-  ![Popup dialog stating a missing JavaFX installation](/images/Installation/missing_javafx.png)
+[[/images/Installation/missing_javafx.png|Popup dialog stating that a JavaFX installation is missing]]
 </p>
 
 Open the console or terminal on your OS.
