@@ -18,7 +18,6 @@
 "Requirements":
 * Either:
   * 64bit JRE 16+, with JavaFX either pre-packed or installed separately
-  * A Minecraft Java Edition installation
 * A computer
   * At least 6 GB of RAM. If lower, more RAM has to manually be assigned to the JVM using the `-Xmx` argument.
     Assigning 4 GB is recommended.
