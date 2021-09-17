@@ -37,7 +37,7 @@ A region is an area of 512x512 blocks (32x32 chunks).</td>
     </td>
   </tr>
   <tr>
-    <td>MCA Selector renders the topmost block by default.<br>In The Nether, this is usually the Nether ceiling which is not particularly helpful.<br>To start rendering at a lower Y-level, the height slider at the top-right corner can be<br>adjusted to start rendering below the Nether ceiling.</td>
+    <td>MCA Selector renders the topmost block by default.<br>In The Nether, this is usually the Nether ceiling which is not particularly helpful.<br>To start rendering at a lower Y-level, the height slider at the top-right corner can be adjusted to start rendering below the Nether ceiling.</td>
     <td>
       <p align="center">
         <a href="/Querz/mcaselector/wiki/images/Navigation/overview_nether_layers.png">
