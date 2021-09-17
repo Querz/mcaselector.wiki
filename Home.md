@@ -4,6 +4,8 @@
 
 ---
 
-[Download and Installation](Installation#download-and-installation)
+[Download and Installation](Installation)
+
+[Navigation](Navigation)
 
 ---
