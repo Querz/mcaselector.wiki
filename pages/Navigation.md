@@ -1,6 +1,6 @@
 ## Opening a World
 
-When opening MCA Selector, it at first shows an empty map with a region and chunk grid. To see a world, use `File --> Open World` and select *the world folder* of the world you would like to open. The world folder always contains a `region` folder (and some other folders, e.g. a `poi` and since Minecraft 1.17 an `entities` folder). If the world is a singleplayer world and the Nether and / or the End have been explored, it will ask for which dimension to be opened.
+When opening MCA Selector, it at first shows an empty map with a region and chunk grid. To see a world, use `File --> Open World` and select *the world folder* of the world you would like to open. The world folder always contains a `region` folder (and some other folders, e.g. a `poi` and since Minecraft 1.17 an `entities` folder). If the world is a single player world and the Nether and / or the End have been explored, it will ask for which dimension to be opened.
 
 ## Navigating the Map
 
