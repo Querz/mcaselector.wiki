@@ -47,7 +47,7 @@ The selection file format is a simple csv format.
   folder, it will create a new `region`, `poi` and `entities` folder with the appropriate files.
 * By using `Selection --> Copy chunks` the selection can be *copied* to clipboard. It can then be *pasted* into either 
   the same world or a completely different world using `Selection --> Paste chunks`. Move the pasted chunks around 
-  to the desired target location, then use `Selection --> Paste chunks` again to open the [Chunk Import](Chunk Import)
+  to the desired target location, then use `Selection --> Paste chunks` again to open the [Chunk Import](Chunk%20Import)
   dialog for more options.
 * *Bulk-change values* in those chunks. See [NBT Changer](NBT%20Changer) for more information.
 * Export all selected chunks as an *image* using `Selection --> Export as image`. When empty chunks are selected, they 
