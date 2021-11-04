@@ -12,7 +12,7 @@ A selection can be created in multiple ways.
 
 ### Using filters
 
-* See [Chunk Filter](Chunk%20Filter).
+* See [Chunk Filter](Chunk-Filter).
 
 ### Inverting an existing selection.
 
@@ -47,9 +47,9 @@ The selection file format is a simple csv format.
   folder, it will create a new `region`, `poi` and `entities` folder with the appropriate files.
 * By using `Selection --> Copy chunks` the selection can be *copied* to clipboard. It can then be *pasted* into either 
   the same world or a completely different world using `Selection --> Paste chunks`. Move the pasted chunks around 
-  to the desired target location, then use `Selection --> Paste chunks` again to open the [Chunk Import](Chunk%20Import)
+  to the desired target location, then use `Selection --> Paste chunks` again to open the [Chunk Import](Chunk-Import)
   dialog for more options.
-* *Bulk-change values* in those chunks. See [NBT Changer](NBT%20Changer) for more information.
+* *Bulk-change values* in those chunks. See [NBT Changer](NBT-Changer) for more information.
 * Export all selected chunks as an *image* using `Selection --> Export as image`. When empty chunks are selected, they 
   are exported without the background color but with transparency instead to simplify further editing of the 
   resulting image.
@@ -62,8 +62,8 @@ The selection file format is a simple csv format.
 
 ### Selecting only one chunk
 
-* Edit this chunks data manually (see [Chunk Editor](Chunk%20Editor)).
-* The [NBT Changer](NBT%20Changer) now shows this chunks values as a preview for some fields.
+* Edit this chunks data manually (see [Chunk Editor](Chunk-Editor)).
+* The [NBT Changer](NBT-Changer) now shows this chunks values as a preview for some fields.
 
 ### Selecting exactly two chunks
 
