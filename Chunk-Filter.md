@@ -4,7 +4,7 @@ these conditions can be used to create a very specific query describing what chu
 exported or selected.
 
 <p align="center">
-  <img src="/Querz/mcaselector/wiki/images/Chunk-Filter/filter_chunks.png" alt="MCA Selector window showing the chunk 
+  <img src="/Querz/mcaselector/wiki/images/Chunk%20Filter/filter_chunks.png" alt="MCA Selector window showing the chunk 
 filter">
 </p>
 
