@@ -17,6 +17,10 @@ A selection can be created in multiple ways.
 ### Inverting an existing selection.
 
 * Use `Selection --> Invert` to invert a selection.
+* A selection can also be inverted on a per-region basis *only* if a region contains any form of selection (either the 
+  entire region is selected or at least one chunk in the region is selected). Use `Selection --> Invert selected regions` to achieve this.
+  This is not a toggle though, so inverting a fully selected region will fully deselect it, and it will not be 
+  reselected after inverting selected regions again.
 
 ---
 
