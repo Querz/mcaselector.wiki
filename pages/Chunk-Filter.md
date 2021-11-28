@@ -34,6 +34,9 @@ they do:
 | Structures | String | One or multiple structure names, separated by comma (,). A list of all valid structure names can be found [here](https://github.com/Querz/mcaselector/blob/master/src/main/resources/mapping/all_structures.txt). Custom structures are supported, though they must be declared in single quotes ('). |
 | #Entities | int | The total amount of entities in that chunk. |
 | #TileEntities | int | The total amount of tile entities in that chunk. |
+| PlayerLocation | String | Loads player locations from a directory containing player data files. The syntax is the following: `<directory><path-separator><dimension>`. `directory` is the path to the player data files, `path-separator` is the path separator used on the current OS to separate paths (`;` on Windows, `:` on Mac / Linux) and `dimension` is the dimension of the player location, e.g. `minecraft:overworld` (or e.g. `1` in older Minecraft versions). |
+| PlayerSpawn | String | Loads player spawn locations from a directory containing player data files. The syntax is identical to the `PlayerLocation` filter. |
+| Circle | String | Creates a circular selection starting at a center point with a specific radius. Syntax: `<center-x>;<center-z>;<radius>`. The center coordinates are chunk coordinates and the radius is measured in chunks. Multiple circles can be chained with a comma (,). |
 
 Fields that allow multiple comma separated values act the same as multiple consecutive filters of the same type with
 single values connected with the `AND` operator.
