@@ -6,3 +6,18 @@
 * [Download and Installation](Installation)
 * [Navigation](Navigation)
 * [Selections](Selections)
+
+**Advanced editing**
+* [Chunk Filter](Chunk-Filter)
+* [Overlays](Overlays)
+* [Chunk Editor](Chunk-Editor)
+* [Chunk Import](Chunk-Import)
+* [NBT Changer](NBT-Changer)
+* [CLI Mode](CLI-Mode)
+
+**Development**
+* [Caching](Caching)
+* [Debugging](Debugging)
+* [Checkout and Building](Checkout)
+* [Translation](Translation)
+* [Supported Versions](Supported-Versions)

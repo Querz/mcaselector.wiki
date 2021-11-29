@@ -4,16 +4,15 @@
 
 ---
 
-[**Download Version 1.16.3 (Windows Installer)**](https://github.com/Querz/mcaselector/releases/download/1.16.3/MCA_Selector_Setup.exe)
+[**Download Version 1.17 (Windows Installer)**](https://github.com/Querz/mcaselector/releases/download/1.17/MCA_Selector_Setup.exe)
 
 "Requirements":
 * Windows 7-10 64bit
-* At least 6 GB of RAM
+* At least 4 GB of RAM
 
 ---
 
-[**Download Version 1.16.3 (Universal)**](https://github.com/Querz/mcaselector/releases/download/1.16.3/mcaselector-1.16.3.jar)
-
+[**Download Version 1.17 (Universal)**](https://github.com/Querz/mcaselector/releases/download/1.17/mcaselector-1.17.jar)
 
 "Requirements":
 * Either:

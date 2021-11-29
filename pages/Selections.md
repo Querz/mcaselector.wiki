@@ -2,6 +2,10 @@
 
 A selection can be created in multiple ways.
 
+<p align="center">
+  <img src="/Querz/mcaselector/wiki/images/Selections/selections.png" alt="MCA Selector window showing chunk and region selections">
+</p>
+
 ### Using the mouse buttons
 
 * There are two selection modes. When zooming in until the chunk grid can be seen, individual chunks can be 
@@ -12,7 +16,7 @@ A selection can be created in multiple ways.
 
 ### Using filters
 
-* See [Chunk Filter](Chunk-Filter).
+* See [Chunk Filter](Chunk-Filter.md).
 
 ### Inverting an existing selection.
 
@@ -49,7 +53,7 @@ The selection file format is a simple csv format.
 * A selection can be used to *delete* selected chunks using `Selection --> Delete selected chunks`.
 * It can be used to *export* selected chunks using `Selection --> Export selected chunks`. When choosing a target 
   folder, it will create a new `region`, `poi` and `entities` folder with the appropriate files.
-* By using `Selection --> Copy chunks` the selection can be *copied* to clipboard. It can then be *pasted* into either 
+* By using `Selection --> Copy chunks` the selection can be *copied* to the clipboard. It can then be *pasted* into either 
   the same world or a completely different world using `Selection --> Paste chunks`. Move the pasted chunks around 
   to the desired target location, then use `Selection --> Paste chunks` again to open the [Chunk Import](Chunk-Import)
   dialog for more options.
