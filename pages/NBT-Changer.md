@@ -1,9 +1,10 @@
 The NBT Changer modifies the world files directly by changing specific values.
 
 <p align="center">
-  <img src="/Querz/mcaselector/wiki/images/Chunk-Filter/change_nbt.png" alt="MCA Selector window showing the nbt 
-changer">
+  <img src="/Querz/mcaselector/wiki/images/NBT-Changer/change_nbt.png" alt="MCA Selector window showing the nbt changer">
 </p>
+
+## Fields
 
 The following values can be changed:
 
@@ -24,7 +25,25 @@ The following values can be changed:
 Once the field is highlighted in green, the value is considered valid and will be changed. A gray field, no matter
 its content, will be ignored.
 
+## Field string
+
 A string representation of the to-be-changed fields is printed in a text field below the editor. When entering a
 valid string into this field directly, press `Enter` to parse it into the editor.
 
 For more information about the fields have a look at the chunk format description on [Minecraft Wiki](https://minecraft.gamepedia.com/Chunk_format).
+
+## Options
+
+### Change
+
+When this option is selected, the fields will only be changed if they already exist in the chunk.
+
+### Force
+
+When this option is selected, the fields will be forcefully added to the chunk. This only works if the chunk already exists
+and it doesn't work for all fields: Exemptions are the `ReplaceBlocks`, `DeleteEntities`, `DeleteSections` and `FixStatus` fields.
+
+### Apply to selection only
+
+When this option is selected, only the fields in the current selection will be changed or set. If this is *not* set, it
+will change / set the fields in *all* existing chunks.
