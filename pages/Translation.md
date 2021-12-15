@@ -17,6 +17,7 @@ The following languages are available:
 * Polish (Poland) (thanks to [@Marcinolak](https://github.com/Marcinolak) for translating)
 * Japanese (Japan) (thanks to [@Uguisu64J](https://github.com/Uguisu64J) for translating)
 * Turkish (Turkey) (thanks to [@EReaXe](https://github.com/EReaXe) for translating)
+* Korean (Korea) (thanks to [@Saebyul1221](https://github.com/Saebyul1221) for translating)
 
 If you would like to contribute a translation, you can find the language files in
 [resources/lang/](https://github.com/Querz/mcaselector/tree/master/src/main/resources/lang). The files
