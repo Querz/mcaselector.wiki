@@ -39,7 +39,7 @@ For Windows:
 
 For MacOS:
 
-* Download the JRE-FX-17 from [HERE](https://cdn.azul.com/zulu/bin/zulu17.30.51-ca-fx-jre17.0.1-macosx_x64.zip) ([HERE](https://cdn.azul.com/zulu/bin/zulu17.32.13-ca-jdk17.0.2-macosx_aarch64.zip) for Apple M1) into
+* Download the JRE-FX-17 from [HERE](https://cdn.azul.com/zulu/bin/zulu17.30.51-ca-fx-jre17.0.1-macosx_x64.zip) ([HERE](https://cdn.azul.com/zulu/bin/zulu17.34.19-ca-fx-jre17.0.3-macosx_aarch64.zip) for Apple M1) into
   an empty folder.
 * Extract the content of the downloaded .zip file into this folder.
 * Press `Cmd+Space`, type `Terminal` and press `Enter`. Go into the previously extracted folder and drag and drop
