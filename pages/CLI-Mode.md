@@ -4,112 +4,132 @@ A cheat-sheet with all commands can be found [here](https://gist.githubuserconte
 
 ## Modes
 
-| Mode | Parameter | Description |
-| ---- | --------- | ----------- |
-| Create selection | `--mode select` | Create a selection from a filter query and save it as a CSV file. |
-| Export chunks | `--mode export` | Export chunks based on a filter query and/or a selection. |
-| Import chunks | `--mode import` | Import chunks with an optional offset. |
-| Delete chunks | `--mode delete` | Delete chunks based on a filter query and/or a selection. |
-| Change NBT | `--mode change` | Changes NBT values in an entire world or only in chunks based on a selection. |
-| Cache images | `--mode cache` | Generates the cache images for an entire world. |
-| Generate image | `--mode image` | Generates a single image based on a selection. |
+| Mode             | Parameter       | Description                                                                   |
+|------------------|-----------------|-------------------------------------------------------------------------------|
+| Create selection | `--mode select` | Create a selection from a filter query and save it as a CSV file.             |
+| Export chunks    | `--mode export` | Export chunks based on a filter query and/or a selection.                     |
+| Import chunks    | `--mode import` | Import chunks with an optional offset.                                        |
+| Delete chunks    | `--mode delete` | Delete chunks based on a filter query and/or a selection.                     |
+| Change NBT       | `--mode change` | Changes NBT values in an entire world or only in chunks based on a selection. |
+| Cache images     | `--mode cache`  | Generates the cache images for an entire world.                               |
+| Generate image   | `--mode image`  | Generates a single image based on a selection.                                |
 
 ## Mandatory and optional parameters
 
 ### Mode: Create selection
 
-| Parameter | Description | Mandatory |
-| --------- | ----------- | :-------: |
-| `--region <directory>` | The world's region folder for which to create the selection. | Yes |
-| `--poi <directory>` | The world's poi folder. | No |
-| `--entities <directory>` | The world's entities folder. | No |
-| `--query <filter-query>` | The filter query to use to create a selection. | Yes |
-| `--output <csv-file>` | The CSV-file to save the selection to. | Yes |
-| `--radius <positive number>` | The radius for adjacent chunks to be selected | No, default `0` |
+| Parameter                    | Description                                                             |    Mandatory    |
+|------------------------------|-------------------------------------------------------------------------|:---------------:|
+| `--world <directory>`        | The world folder for which to the create the selection.                 |       Yes       |
+| `--region <directory>`       | The world's region folder to override the region folder from `--world`. |       No        |
+| `--poi <directory>`          | The world's poi folder.                                                 |       No        |
+| `--entities <directory>`     | The world's entities folder.                                            |       No        |
+| `--query <filter-query>`     | The filter query to use to create a selection.                          |       Yes       |
+| `--output <csv-file>`        | The CSV-file to save the selection to.                                  |       Yes       |
+| `--radius <positive number>` | The radius for adjacent chunks to be selected                           | No, default `0` |
 
 ### Mode: Export chunks
 
-| Parameter | Description | Mandatory |
-| --------- | ----------- | :-------: |
-| `--region <directory>` | The source world's region folder to export chunks from. | Yes |
-| `--poi <directory>` | The source world's poi folder. | No, but needs `--output-poi` if specified |
-| `--entities <directory>` | The source world's entities folder. | No, but needs `--output-entities` if specified |
-| `--output-region <directory>` | The target region folder of the exported chunks. The directory MUST be empty. | Yes |
-| `--output-poi <directory>` | The target poi folder. | Yes if `--poi` is specified |
-| `--output-entities <directory>` | The target entities folder. | Yes if `--entities` is specified |
-| `--query <filter-query>` | The filter query to use to export the chunks. | Yes if `--selection` is not set, otherwise No |
-| `--selection <csv-file>` | The csv-file to load a selection from. | Yes if `--query` is not set, otherwise No |
+| Parameter                       | Description                                                                  |                   Mandatory                   |
+|---------------------------------|------------------------------------------------------------------------------|:---------------------------------------------:|
+| `--world <directory>`           | The world folder from which to export.                                       |                      Yes                      |
+| `--region <directory>`          | The world's region folder to override the region folder from `--world`.      |                      No                       |
+| `--poi <directory>`             | The source world's poi folder.                                               |                      No                       |
+| `--entities <directory>`        | The source world's entities folder.                                          |                      No                       |
+| `--output <directory>`          | The target world folder of the exported chunks. The directory MUST be empty. |                      Yes                      |
+| `--output-region <directory>`   | The target region folder to override the region folder created by `--output` |                      No                       |
+| `--output-poi <directory>`      | The target poi folder.                                                       |                      No                       |
+| `--output-entities <directory>` | The target entities folder.                                                  |                      No                       |
+| `--query <filter-query>`        | The filter query to use to export the chunks.                                | Yes if `--selection` is not set, otherwise No |
+| `--selection <csv-file>`        | The csv-file to load a selection from.                                       |   Yes if `--query` is not set, otherwise No   |
 
 ### Mode: Import chunks
 
-| Parameter | Description | Mandatory |
-| --------- | ----------- | :-------: |
-| `--region <directory>` | The target world's region folder to import chunks to. | Yes |
-| `--poi <directory>` | The target world's poi folder. | No, but needs `--input-poi` if specified |
-| `--entities <directory>` | The target world's entities folder. | No, but needs `--input-entities` if specified |
-| `--input-region <directory>` | The source region folder to import the chunks from. | Yes |
-| `--input-poi <directory>` | The source poi folder. | Yes if `--poi` is specified |
-| `--input-entities <directory>` | The source entities folder | Yes if `--entities` is specified |
-| `--offset-x <number>` | The offset in chunks in x-direction. | No, default `0` |
-| `--offset-z <number>` | The offset in chunks in z-direction. | No, default `0` |
-| `--overwrite` | Whether to overwrite existing chunks. | No, default `false` |
-| `--selection <csv-file>` | A specific selection where to import chunks to. | No |
-| `--input-selection <csv-file>` | A specific selection for the source world listing what chunks to import into the target world. | No |
-| `--sections <range\|number[,...]>` | One or a range of section indices. A range has the format `<from>:<to>`, inclusive. Omitting `<from>` sets the lowest possible value, omitting `<to>` sets the highest possible value. `:` or `true` means _all_ sections. Multiple ranges or single indices can be defined by separating them with a comma. | No, default all sections |
+| Parameter                            | Description                                                                                                                                                                                                                                                                                                  |        Mandatory         |
+|--------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|:------------------------:|
+| `--world <directory>`                | The target world folder to which to import.                                                                                                                                                                                                                                                                  |           Yes            |
+| `--region <directory>`               | The target world's region folder to override the region folder from `--world`.                                                                                                                                                                                                                               |            No            |
+| `--poi <directory>`                  | The target world's poi folder.                                                                                                                                                                                                                                                                               |            No            |
+| `--entities <directory>`             | The target world's entities folder.                                                                                                                                                                                                                                                                          |            No            |
+| `--source-world <directory>`         | The source world from which to import chunks.                                                                                                                                                                                                                                                                |           Yes            |
+| `--source-region <directory>`        | The source world's region folder to override the region folder from `--source-world`.                                                                                                                                                                                                                        |            No            |
+| `--source-poi <directory>`           | The source world's poi folder.                                                                                                                                                                                                                                                                               |            No            |
+| `--source-entities <directory>`      | The source world's entities folder                                                                                                                                                                                                                                                                           |            No            |
+| `--x-offset <number>`                | The offset in chunks in x-direction.                                                                                                                                                                                                                                                                         |     No, default `0`      |
+| `--y-offset <number>`                | The offset in sections in y-direction.                                                                                                                                                                                                                                                                       |     No, default `0`      |
+| `--z-offset <number>`                | The offset in chunks in z-direction.                                                                                                                                                                                                                                                                         |     No, default `0`      |
+| `--overwrite`                        | Whether to overwrite existing chunks.                                                                                                                                                                                                                                                                        |   No, default `false`    |
+| `--selection <csv-file>`             | A specific selection where to import chunks to.                                                                                                                                                                                                                                                              |            No            |
+| `--source-selection <csv-file>`      | A specific selection for the source world listing what chunks to import into the target world.                                                                                                                                                                                                               |            No            |
+| `--sections <range or number[,...]>` | One or a range of section indices. A range has the format `<from>:<to>`, inclusive. Omitting `<from>` sets the lowest possible value, omitting `<to>` sets the highest possible value. `:` or `true` means _all_ sections. Multiple ranges or single indices can be defined by separating them with a comma. | No, default all sections |
 
 ### Mode: Delete chunks
 
-| Parameter | Description | Mandatory |
-| --------- | ----------- | :-------: |
-| `--region <directory>` | The world's region folder to delete chunks from. | Yes |
-| `--poi <directory>` | The world's poi folder. | No |
-| `--entities <directory>` | The world's entities folder. | No |
-| `--query <filter-query>` | The filter query to use to delete the chunks. | Yes if `--input` is not set, otherwise No |
-| `--selection <csv-file>` | The csv-file to load a selection from. | Yes if `--query` is not set, otherwise No |
+| Parameter                | Description                                                             |                 Mandatory                 |
+|--------------------------|-------------------------------------------------------------------------|:-----------------------------------------:|
+| `--world <directory>`    | The world folder from which to delete chunks.                           |                    Yes                    |
+| `--region <directory>`   | The world's region folder to override the region folder from `--world`. |                    No                     |
+| `--poi <directory>`      | The world's poi folder.                                                 |                    No                     |
+| `--entities <directory>` | The world's entities folder.                                            |                    No                     |
+| `--query <filter-query>` | The filter query to use to delete the chunks.                           | Yes if `--input` is not set, otherwise No |
+| `--selection <csv-file>` | The csv-file to load a selection from.                                  | Yes if `--query` is not set, otherwise No |
 
 ### Mode: Change NBT
 
-| Parameter | Description | Mandatory |
-| --------- | ----------- | :-------: |
-| `--region <directory>` | The world's region folder in which NBT values should be changed. | Yes |
-| `--poi <directory>` | The world's poi folder. | No |
-| `--entities <directory>` | The world's entities folder. | No |
-| `--fields <values>` | The values to be changed. | Yes |
-| `--selection <csv-file>` | The csv-file to load a selection from. | No |
-| `--force` | Whether the value should be created if the key doesn't exist. | No, default `false` |
+| Parameter                | Description                                                             |      Mandatory      |
+|--------------------------|-------------------------------------------------------------------------|:-------------------:|
+| `--world <directory>`    | The world folder for which to change NBT fields.                        |         Yes         |
+| `--region <directory>`   | The world's region folder to override the region folder from `--world`. |         No          |
+| `--entities <directory>` | The world's entities folder.                                            |         No          |
+| `--fields <values>`      | The values to be changed.                                               |         Yes         |
+| `--selection <csv-file>` | The csv-file to load a selection from.                                  |         No          |
+| `--force`                | Whether the value should be created if the key doesn't exist.           | No, default `false` |
 
 ### Mode: Cache images
 
 **Notice**
 This requires a working JavaFX installation.
 
-| Parameter | Description | Mandatory |
-| --------- | ----------- | :-------: |
-| `--region <directory>` | The world to create cache images from. | Yes |
-| `--output <directory>` | Where the cache files will be saved. | Yes |
-| `--zoom-level <1\|2\|4\|8>` | The zoom level for which to generate the images. | No, generates images for all zoom levels if not specified |
+| Parameter                         | Description                                                             |                         Mandatory                         |
+|-----------------------------------|-------------------------------------------------------------------------|:---------------------------------------------------------:|
+| `--world <directory>`             | The world folder for which to generate the cache files.                 |                            Yes                            |
+| `--region <directory>`            | The world's region folder to override the region folder from `--world`. |                            No                             |
+| `--output <directory>`            | Where the cache files will be saved.                                    |                            Yes                            |
+| `--zoom-level <1 or 2 or 4 or 8>` | The zoom level for which to generate the images.                        | No, generates images for all zoom levels if not specified |
 
 ### Mode: Generate image
 
 **Notice**
-This requires a working JavaFX installation
+This requires a working JavaFX installation.
 
-| Parameter | Description | Mandatory |
-| --------- | ----------- | :-------: |
-| `--region <directory>` | The world to create cache images from. | Yes |
-| `--output <png-file>` | Where the generated image will be saved. | Yes |
-| `--selection <csv-file>` | The csv-file to a load a selection from. | Yes |
+| Parameter                                | Description                                                                                                    |                      Mandatory                      |
+|------------------------------------------|----------------------------------------------------------------------------------------------------------------|:---------------------------------------------------:|
+| `--world <directory>`                    | The world folder from which to generate the image.                                                             |                         Yes                         |
+| `--region <directory>`                   | The world's region folder to override the region folder from `--world`.                                        |                         No                          |
+| `--output <png-file>`                    | Where the generated image will be saved.                                                                       |                         Yes                         |
+| `--selection <csv-file>`                 | The csv-file from which to a load a selection.                                                                 |                         Yes                         |
+| `--render-height <-64 - 319>`            | The Y level for which to render the image.                                                                     |                  No, default `319`                  |
+| `--render-caves`                         | Whether to render in cave mode. Does not work together with `--render-layer-only`.                             |                 No, default `false`                 |
+| `--render-layer-only`                    | Whether to render the current layer only, specified be `--render-height`.                                      |                 No, default `false`                 |
+| `--render-shade <true or false>`         | Whether to shade the image for height. Does not work together with `--render-caves` and `--render-layer-only`. |                 No, default `true`                  |
+| `--render-water-shade <true or false>`   | Whether to shade the water for depth. Does not work together with `--render-caves` and `--render-layer-only`.  |                 No, default `true`                  |
+| `--overlay-type <overlay>`               | The overlay to render on top of the image.                                                                     |                         No                          |
+| `--overlay-min-value <string or number>` | The minimum value to be used for the overlay gradient.                                                         | Yes, if `--overlay-type` is specified, otherwise No |
+| `--overlay-max-value <string or number>` | The maximum value to be used for the overlay gradient.                                                         | Yes, if `--overlay-type` is specified, otherwise No |
+| `--overlay-data <string>`                | Additional data used for some overlay types, e.g. the `Custom` type.                                           | Yes, if the overlay type requires it, otherwise No  |
+| `--overlay-min-hue <float>`              | The minimum hue used for the overlay gradient, ranging from `0.0` to `1.0`.                                    |              No, default `0.66666667`               |
+| `--overlay-max-hue <float>`              | The maximum hue used for the overlay gradient, ranging from `0.0` to `1.0`.                                    |                  No, default `0.0`                  |
+
 
 ### Configuration parameters
 
 These parameters can be used in combination with all modes.
 
-| Parameter | Description | Mandatory |
-| --------- | ----------- | :-------: |
-| `--debug` | Enables debug messages. | No |
-| `--process-threads <number>` | The amounts of Threads to be used for processing data. | No, default is the `amount of processor cores - 2`, minimum `1` |
-| `--write-threads <number>` | The amount of Threads to be used for writing data to disk. | No, default ìs the `amount of processor cores`, maximum `4` |
-| `--max-loaded-files <number>` | The maximum amount of simultaneously loaded files. | No, default is the `maximum heap size in GB * 2`, minimum `1` |
+| Parameter                     | Description                                                |                                  Mandatory                                   |
+|-------------------------------|------------------------------------------------------------|:----------------------------------------------------------------------------:|
+| `--debug`                     | Enables debug messages to be printed to the log file.      |                                      No                                      |
+| `--process-threads <number>`  | The amounts of Threads to be used for processing data.     | No, default is the `amount of processor cores - 2`, minimum `1`, maximum `4` |
+| `--write-threads <number>`    | The amount of Threads to be used for writing data to disk. |         No, default ìs the `amount of processor cores`, maximum `4`          |
 
 ## Filter query
 
@@ -133,7 +153,7 @@ The query for changing NBT values in chunks looks slightly different to the filt
 separated list of assignments.
 Example:
 ```
---filter "LightPopulated = 1, Status = empty"
+--fields "LightPopulated = 1, Status = empty"
 ```
 This will set the field "LightPopulated" to "1" and "Status" to "empty". Just like the filter query, the query to
 change values is printed to the console when using the UI in debug mode.
